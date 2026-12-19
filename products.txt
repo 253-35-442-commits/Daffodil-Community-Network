@@ -1,0 +1,7 @@
+1|stokes|Camera|20000.00|Available|Almost new camera
+2|stokes|laptop|30000.00|Sold|Hp laptop
+3|stokes|Phone|80000.00|Available|Iphone 15 pro max
+4|joe root|cycle|5000.00|Sold|duranto cycle
+5|abir|camera|55000.00|Available|Canon 200D
+6|abir|Phone|10000.00|Available|Realme Narzo
+7|sajid|phonr|120000.00|Available|iphone

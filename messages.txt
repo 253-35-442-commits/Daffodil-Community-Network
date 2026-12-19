@@ -1,0 +1,13 @@
+stokes|sakib|Hi,how are you
+stokes|archer|hello!what are you doing
+abir|sakib|Hi!What's going
+abir|joe root|hello!How are you?
+sakib|stokes|hello, I am fine
+sakib|joe root|well, what about you
+sakib|stokes|well, what about you
+sakib|abir|fine, meet me after class
+shanto|mushfiq|Hi, how are you?
+mushfiq|shanto|Fine, Everything okay, Sir.
+shanto|mushfiq|Stay happy, stay blessed
+sajid|shanto|hey shanto
+Ebadod|sajid|hello sajid kmn aso

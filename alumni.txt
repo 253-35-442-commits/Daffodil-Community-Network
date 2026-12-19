@@ -1,0 +1,7 @@
+1|shanto|Shahoriar Islam|SWE|2026|Microsoft|Senior Project Manager
+2|hridoy|hridoy1234|SWE|2022|Microsoft|Developer
+3|mushfiq|Mushfiqur Rahim|SWE|2021|Google|Manager
+4|sadad|Shihab Al Sadad|CSE|2024|Facebook|System Analyst
+5|safwan|Safwan Abrar|CSE|2024|Open AI|Senior Assistant Manager
+6|rawnok|Tahmid Hasan Rawnok|EEE|2024|Intel|Designer
+7|mukto|Rawful Mukto|TE|2030|Torque Fashion|Marchendiser

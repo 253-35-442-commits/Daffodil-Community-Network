@@ -1,0 +1,12 @@
+1|Ebadod|i have a book if you want to purchase inbox me
+1|Ebadod|okay
+2|joe root|inbox me
+1|stokes|hello
+2|stokes|inbox me
+3|stokes|hello
+1|joe root|Hi
+2|joe root|Hello
+3|joe root|Hello
+1|abir|inbox me
+5|shanto|yes, meet me at Bonolota
+1|Ebadod|hey 
